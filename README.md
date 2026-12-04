@@ -1,6 +1,6 @@
 # 有道单词卡 M3 墨水屏改造 · 实时数据显示器
 
-**Turn a Youdao Word Card M3 (YDW011) e-ink device into a real-time BLE-driven display.**
+**中文** | [English](README.en.md)
 
 把网易有道电子单词卡 M3（型号 YDW011，墨水屏 296×152）改造成 Mac 通过蓝牙驱动的
 实时信息屏。本项目逆向了它的杰理(JieLi) BLE 私有协议（认证 + 图片文件传输），
